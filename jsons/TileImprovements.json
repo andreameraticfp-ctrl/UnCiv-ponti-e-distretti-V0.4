@@ -1,0 +1,321 @@
+[
+  {
+    "name": "Ponte marino",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere residenziale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere portuale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units",
+      "Can only be built on [Coastal] tiles"
+    ]
+  },
+  {
+    "name": "Quartiere industriale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere commerciale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere militare",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere religioso",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere culturale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere scientifico",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Road",
+    "terrainsCanBeBuiltOn": [
+      "Land",
+      "Ponte ibrido",
+      "Ponte ibrido diagonale NE-SO",
+      "Ponte ibrido diagonale NO-SE",
+      "Ponte ibrido curva NE-E",
+      "Ponte ibrido curva E-SE",
+      "Ponte ibrido curva SE-SO",
+      "Ponte ibrido curva SO-O",
+      "Ponte ibrido curva O-NO",
+      "Ponte ibrido curva NO-NE"
+    ],
+    "turnsToBuild": 4,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Costs [1] [Gold] per turn when in your territory"
+    ],
+    "shortcutKey": "R",
+    "civilopediaText": [
+      {
+        "text": "Reduces movement cost to ½ if the other tile also has a Road or Railroad"
+      },
+      {
+        "text": "Reduces movement cost to ⅓ with Machinery",
+        "link": "Technology/Machinery"
+      },
+      {
+        "text": "Requires Engineering to bridge rivers",
+        "link": "Technology/Engineering"
+      }
+    ]
+  },
+  {
+    "name": "Railroad",
+    "terrainsCanBeBuiltOn": [
+      "Land",
+      "Ponte ibrido",
+      "Ponte ibrido diagonale NE-SO",
+      "Ponte ibrido diagonale NO-SE",
+      "Ponte ibrido curva NE-E",
+      "Ponte ibrido curva E-SE",
+      "Ponte ibrido curva SE-SO",
+      "Ponte ibrido curva SO-O",
+      "Ponte ibrido curva O-NO",
+      "Ponte ibrido curva NO-NE"
+    ],
+    "turnsToBuild": 4,
+    "techRequired": "Railroads",
+    "uniques": [
+      "Can be built outside your borders",
+      "Costs [2] [Gold] per turn when in your territory"
+    ],
+    "shortcutKey": "R",
+    "civilopediaText": [
+      {
+        "text": "Reduces movement cost to ⅒ if the other tile also has a Railroad"
+      },
+      {
+        "text": "Provides a +25% [Production] bonus to cities connected to the capital by Railroads"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino diagonale NE-SO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Rettifilo nord-est / sud-ovest; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino diagonale NO-SE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Rettifilo nord-ovest / sud-est; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva NE-E",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo nord-est / est; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva E-SE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo est / sud-est; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva SE-SO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo sud-est / sud-ovest; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva SO-O",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo sud-ovest / ovest; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva O-NO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo ovest / nord-ovest; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva NO-NE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Raccordo nord-ovest / nord-est; seleziona manualmente il raccordo nel menu della chiatta"
+      }
+    ]
+  }
+]

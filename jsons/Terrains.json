@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Ponte ibrido",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido diagonale NE-SO",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido diagonale NO-SE",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva NE-E",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva E-SE",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva SE-SO",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva SO-O",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva O-NO",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  },
+  {
+    "name": "Ponte ibrido curva NO-NE",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  }
+]

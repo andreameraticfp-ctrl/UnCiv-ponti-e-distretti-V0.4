@@ -1,0 +1,15 @@
+{
+  "name": "GlobalUniques",
+  "uniques": [
+    "Turn this tile into a [Ponte ibrido] tile <upon building a [Ponte marino] improvement>",
+    "[+3 Food] [in all cities connected to capital]",
+    "Turn this tile into a [Ponte ibrido diagonale NE-SO] tile <upon building a [Ponte marino diagonale NE-SO] improvement>",
+    "Turn this tile into a [Ponte ibrido diagonale NO-SE] tile <upon building a [Ponte marino diagonale NO-SE] improvement>",
+    "Turn this tile into a [Ponte ibrido curva NE-E] tile <upon building a [Ponte marino curva NE-E] improvement>",
+    "Turn this tile into a [Ponte ibrido curva E-SE] tile <upon building a [Ponte marino curva E-SE] improvement>",
+    "Turn this tile into a [Ponte ibrido curva SE-SO] tile <upon building a [Ponte marino curva SE-SO] improvement>",
+    "Turn this tile into a [Ponte ibrido curva SO-O] tile <upon building a [Ponte marino curva SO-O] improvement>",
+    "Turn this tile into a [Ponte ibrido curva O-NO] tile <upon building a [Ponte marino curva O-NO] improvement>",
+    "Turn this tile into a [Ponte ibrido curva NO-NE] tile <upon building a [Ponte marino curva NO-NE] improvement>"
+  ]
+}
